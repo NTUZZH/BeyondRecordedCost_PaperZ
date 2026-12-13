@@ -49,6 +49,7 @@ the constant-currency deflation are included under `data/raw/cpi/`.
 | `run_all.sh` | one-command reproduction |
 | `results/` | machine-generated JSON/CSV, the single source of truth for every reported number |
 | `tables/` | manuscript tables T1..T7 (LaTeX + CSV) and the tables of the Supplemental Materials (`A*` files) |
+| `supplemental/` | the Supplemental Materials PDF of the paper |
 | `assets/fonts/` | TrueType build of TeX Gyre Termes (GUST Font License), so figures render in the same Times face as the paper; rebuild with `python src/utils/make_fonts.py` |
 
 ## Pipeline stages
@@ -78,7 +79,7 @@ and criterion definitions.
   minimax-regret shortlist breaks ties among equally good lists in a stated
   order. The release adds the `p3g` and `p10` analyses and the tables
   T1..T7 and A10..A16. The Supplemental Materials PDF is attached to this
-  release.
+  release and is also kept in `supplemental/`.
 - **v1.0** (August 2026). Release cited by the first submission.
 
 ## License
